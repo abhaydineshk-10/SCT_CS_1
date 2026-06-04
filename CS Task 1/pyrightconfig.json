@@ -1,0 +1,11 @@
+{
+  "include": ["."],
+  "pythonVersion": "3.9",
+  "typeCheckingMode": "basic",
+  "venvPath": ".",
+  "executionEnvironments": [
+    {
+      "root": "."
+    }
+  ]
+}

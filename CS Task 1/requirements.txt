@@ -1,0 +1,5 @@
+# Caesar Cipher — Python dependencies
+# tkinter ships with the Python standard library (no pip install needed).
+# Install dev/test dependencies with:  pip install -r requirements.txt
+
+pytest>=7.0
