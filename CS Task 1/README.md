@@ -81,15 +81,6 @@ Cipher:  D E F G H I J K L M N O P Q R S T U V W X Y Z A B C
 
 ---
 
-## 🖥️ Screenshots
-
-> Launch the app with `python app.py` to see the interface.
-
-**Main window** — input panel, shift slider, encrypt/decrypt/brute-force actions, live cipher map.
-
-**Brute Force window** — scrollable list of all 25 shift candidates with individual copy buttons.
-
----
 
 ## 🛠️ Tech Stack
 
